@@ -1,1 +1,1 @@
-{"name":"tradersurvivalai","version":"0.4.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4.0.0","esbuild":"^0.25.0"}}
+{"name":"tradersurvivalai","version":"0.4.1","private":true,"type":"module","scripts":{"build":"echo worker.js is prebuilt, nothing to build","deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4.0.0"}}
